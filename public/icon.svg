@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Kuzhu Kanakku">
+  <rect width="192" height="192" rx="40" fill="#134e4a"/>
+  <rect x="28" y="34" width="136" height="124" rx="14" fill="#f6f5f0"/>
+  <rect x="48" y="56" width="38" height="32" rx="4" fill="#0f766e"/>
+  <rect x="106" y="56" width="38" height="32" rx="4" fill="#0f766e"/>
+  <rect x="48" y="102" width="38" height="32" rx="4" fill="#d97706"/>
+  <rect x="106" y="102" width="38" height="32" rx="4" fill="#134e4a"/>
+  <line x1="96" y1="34" x2="96" y2="158" stroke="#134e4a" stroke-width="5"/>
+  <rect x="78" y="138" width="36" height="20" rx="4" fill="#134e4a"/>
+</svg>

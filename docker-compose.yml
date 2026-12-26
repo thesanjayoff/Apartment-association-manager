@@ -1,0 +1,20 @@
+services:
+  kuzhu-kanakku:
+    build: .
+    container_name: kuzhu-kanakku
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATA_DIR=/data
+      - APP_SECRET=${APP_SECRET:-change-me-to-a-64-char-random-hex-secret}
+      - BACKUP_ENCRYPTION_KEY=${BACKUP_ENCRYPTION_KEY:-change-me-to-a-64-char-random-hex-key}
+      - AUTO_SEED_DEMO=${AUTO_SEED_DEMO:-true}
+      - AI_ENABLED=${AI_ENABLED:-false}
+    volumes:
+      - kk_data:/data
+
+volumes:
+  kk_data:

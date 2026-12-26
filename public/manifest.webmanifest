@@ -1,0 +1,20 @@
+{
+  "name": "Kuzhu Kanakku · குழு கணக்கு",
+  "short_name": "Kuzhu Kanakku",
+  "description": "Private bilingual apartment association manager. Append-only ledger, dues, notices, complaints, meetings & facilities.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#134e4a",
+  "lang": "en-IN",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
