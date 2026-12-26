@@ -267,7 +267,7 @@ export function seedDemoIfEmpty(db: DatabaseSync): boolean {
   );
   db.prepare(
     `INSERT INTO resolutions (id, association_id, meeting_id, ref_no, title, title_ta, body, category, linked_record_type, linked_record_id, action_owner, due_date, status, decided_at, recorded_by)
-     VALUES (?, ?, ?, 'RES-2025/03', ?, ?, ?, 'governance', 'association', 'assoc_kaveri', '2025-04-15', 'completed', '2025-04-12', 'usr_secretary')`
+     VALUES (?, ?, ?, 'RES-2025/03', ?, ?, ?, 'governance', 'association', 'assoc_kaveri', 'Committee', '2025-04-15', 'completed', '2025-04-12', 'usr_secretary')`
   ).run(
     resThreshold, assocId, meetingIdPrev,
     'Dual approval threshold for expenses above ₹15,000',
