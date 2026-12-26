@@ -20,7 +20,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.1.1",
+    "@fontsource/ibm-plex-sans": "^6.0.0",
     "@fontsource/noto-sans-tamil": "^5.1.1",
     "exceljs": "^4.4.0",
     "express": "^5.1.0",

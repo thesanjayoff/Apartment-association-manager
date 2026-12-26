@@ -238,7 +238,7 @@ export function renderPrintableReceiptHtml(params: {
 <title>Receipt ${esc(params.receiptNo)} — ${esc(params.associationName)}</title>
 <style>
   @page { size: A5 landscape; margin: 10mm; }
-  body { font-family: 'Noto Sans Tamil', 'Nirmala UI', 'Inter', system-ui, sans-serif; color: #0f172a; margin: 0; padding: 16px; background: #f6f5f0; }
+  body { font-family: 'Noto Sans Tamil', 'Nirmala UI', 'IBM Plex Sans', system-ui, sans-serif; color: #0f172a; margin: 0; padding: 16px; background: #f6f5f0; }
   .sheet { max-width: 720px; margin: 0 auto; background: #fff; border: 2px solid #134e4a; border-radius: 10px; overflow: hidden; position: relative; }
   .head { background: #134e4a; color: #f6f5f0; padding: 16px 24px; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
   .head h1 { margin: 0; font-size: 20px; }
