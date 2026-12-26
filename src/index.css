@@ -1,0 +1,167 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/noto-sans-tamil/400.css";
+@import "@fontsource/noto-sans-tamil/500.css";
+@import "@fontsource/noto-sans-tamil/600.css";
+@import "@fontsource/noto-sans-tamil/700.css";
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f5f0;
+  --surface: #ffffff;
+  --surface-alt: #efeee7;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --brand: #134e4a;
+  --brand-soft: #ecfdf5;
+  --brand-mid: #0f766e;
+  --amber: #b45309;
+  --amber-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --border: #dddad0;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: rgba(19, 78, 74, 0.12);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minimum 48px accessible touch targets for older residents */
+button,
+a.btn,
+select,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="tel"],
+textarea {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 2px;
+}
+
+.kk-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.kk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.08s ease, background-color 0.15s ease;
+  text-decoration: none;
+}
+.kk-btn:active {
+  transform: scale(0.98);
+}
+.kk-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.kk-btn-primary {
+  background: var(--brand);
+  color: #f6f5f0;
+}
+.kk-btn-primary:hover:not(:disabled) {
+  background: #0f3f3c;
+}
+.kk-btn-secondary {
+  background: var(--surface);
+  color: var(--brand);
+  border-color: var(--brand);
+}
+.kk-btn-secondary:hover:not(:disabled) {
+  background: var(--brand-soft);
+}
+.kk-btn-ghost {
+  background: var(--surface-alt);
+  color: var(--ink);
+  border-color: var(--border);
+}
+.kk-btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+
+.kk-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+}
+.kk-input:focus {
+  border-color: var(--brand-mid);
+}
+
+.kk-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.safe-pb {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+  .kk-card {
+    border: 1px solid #cbd5e1;
+    break-inside: avoid;
+  }
+}
